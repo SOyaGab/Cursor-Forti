@@ -1,0 +1,14 @@
+{
+  "name": "prac-root",
+  "version": "1.0.0",
+  "description": "Root package.json to redirect to FortiMorph-Clean project",
+  "scripts": {
+    "start": "cd FortiMorph-Clean && npm start",
+    "android": "cd FortiMorph-Clean && npm run android",
+    "ios": "cd FortiMorph-Clean && npm run ios",
+    "web": "cd FortiMorph-Clean && npm run web",
+    "install": "cd FortiMorph-Clean && npm install",
+    "fortimorph": "cd FortiMorph-Clean && npm start"
+  },
+  "private": true
+}
